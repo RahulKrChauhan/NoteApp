@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="teal1">#00B7B5</color>
+    <color name="teal2">#018790</color>
+    <color name="teal3">#3BC1A8</color>
+    <color name="teal4">#249E94</color>
+    <color name="grey">#4A4F51</color>
+    <color name="pink1">#FF0087</color>
+    <color name="pink2">#FF0066</color>
+    <color name="blue">#202C40</color>
+
+
+
+
+    <color name="noteColor1">#E4FF30</color>
+    <color name="noteColor2">#A4DD00</color>
+    <color name="noteColor3">#EFE1B5</color>
+    <color name="noteColor4">#FA5C5C</color>
+    <color name="noteColor5">#FFE100</color>
+    <color name="noteColor6">#FF6500</color>
+    <color name="noteColor7">#FF0087</color>
+    <color name="noteColor8">#00F7FF</color>
+    <color name="noteColor9">#ED985F</color>
+    <color name="noteColor10">#FFAAB8</color>
+    <color name="noteColor11">#A8DF8E</color>
+</resources>
